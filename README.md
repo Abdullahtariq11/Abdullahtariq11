@@ -1,53 +1,54 @@
 # Hi, I'm Abdullah Tariq
 
-Software Engineer. Currently a co-op at Boeing. Studying M.S. Computer Science at Northeastern (4.0 GPA). I build distributed systems and full-stack applications after hours.
+I'm a software engineer in Vancouver. I build backend systems in Java and Spring Boot, and I ship my own apps and games as [Bitanry](https://bitanry.com).
 
----
+I ram currently working as software engineering at Boeing, and I'm completing an M.S. in Computer Science at Northeastern University (4.0 GPA).
 
-### What I'm working on
+[Portfolio](https://abdullah-tariq-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdullah-tariq-499629171/) · [YouTube](https://www.youtube.com/@bitanry) · [Bitanry](https://bitanry.com)
 
-**FlightStream v2** — Extending a distributed telemetry system to process real-time data from live aircraft via the OpenSky Network API. Built on Kafka, Java 21 Virtual Threads, TimescaleDB, and Redis. Currently adding CQRS, event sourcing, and a WebSocket dashboard.
+## Now
 
-**LeetCode** — Daily practice by pattern. Currently on Two Pointers → working toward FAANG interviews in 8 months.
+- **Bitanry Budget** is in review for the Even Hub store.
+- **Bitanry Soccer**, a 3v3 mixed reality game for Meta Quest 3, is in development.
+- I share how I build things on [YouTube](https://www.youtube.com/@bitanry).
 
----
+## Projects
 
-### Projects
+### [FlightStream](https://github.com/Abdullahtariq11/flight-telemetry-mesh)
+An event-driven system that processes aircraft telemetry in real time, including live flights from the OpenSky Network. It raises safety alerts, detects aircraft that go silent and streams both to a WebSocket dashboard. Load tested with 1,000 concurrent flight streams.
 
-**[FlightStream](https://github.com/abdullahtariq/flight-telemetry-mesh)** — Distributed telemetry mesh  
-Real-time telemetry ingestion from 1,000+ concurrent aircraft streams. Kafka for event streaming, Java 21 Virtual Threads for concurrency, TimescaleDB for time-series storage, Redis TTL for silent flight detection. Load tested at 1,000 concurrent streams with 29,000+ records persisted and zero errors.  
 `Java 21` `Spring Boot` `Kafka` `TimescaleDB` `Redis` `Docker`
 
-**[BrokeTogether](https://github.com/abdullahtariq/broketogether)** — Expense splitting app  
-Full-stack mobile app for splitting shared expenses. Spring Boot REST API with JWT auth, equal/custom/percentage splitting, real-time balance tracking. Deployed on Railway.  
-`Spring Boot` `React Native` `PostgreSQL` `JWT` `Railway`
+### [Bitanry Budget](https://github.com/Abdullahtariq11/BudgetApp-EvenG2)
+A budget app for Even Realities G2 smart glasses. See what's left in each category at a glance, and add expenses with taps and swipes. An optional self-hosted voice agent answers questions like "Can I afford this?"
 
-**Project Management App** — Full-stack project tracker  
-Drag-and-drop Kanban board, real-time dashboard with charts, calendar integration. ASP.NET Core backend, React frontend, deployed on Azure.  
-`ASP.NET Core` `React` `PostgreSQL` `Azure`
+`TypeScript` `Vite` `Even Hub SDK` `Node.js`
 
----
+### [FailWhisperer](https://github.com/Abdullahtariq11/devops-voice-companion)
+A voice assistant that investigates failed GitHub Actions builds and explains what broke, using evidence from the logs. Built for the Amazon Developer Hackathon. [Watch the demo](https://www.youtube.com/watch?v=PWXFrd_PJCA)
 
-### Stack
+`Java` `Spring AI` `MCP` `Amazon Bedrock` `React` `TypeScript`
 
-```
-Languages    Java · Python · JavaScript · C#
-Backend      Spring Boot · ASP.NET Core
-Frontend     React · React Native
-Data         PostgreSQL · TimescaleDB · Redis
-Infra        Kafka · Docker · Docker Compose
-Testing      JUnit 5 · Mockito · Testcontainers
-```
+### [BrokeTogether](https://bitanry.com/apps/broketogether)
+An app for splitting shared expenses with roommates, with equal, custom and percentage splits and live balances.
 
----
+`Spring Boot` `React Native` `PostgreSQL` `JWT`
 
-### Background
+## Stack
 
-- Software Engineering Co-op @ Boeing
-- M.S. Computer Science @ Northeastern University — GPA 4.0
-- B.Eng. Mechatronics @ SFU
-- Previously: Software Test Engineer II @ Gaming Laboratories International
+| | |
+|---|---|
+| **Languages** | Java, TypeScript, JavaScript, C#, Python |
+| **Backend** | Spring Boot, Spring AI, ASP.NET Core |
+| **Frontend** | React, React Native |
+| **Data and messaging** | PostgreSQL, TimescaleDB, Redis, Kafka, RabbitMQ |
+| **Cloud and tools** | Docker, GitHub Actions, AWS Bedrock |
+| **Testing** | JUnit 5, Mockito, Testcontainers |
+| **Games** | Unity, Meta Quest |
 
----
+## Background
 
-*Building in public. Always learning.*
+- Software Engineering Co-op, Boeing (May to December 2026)
+- M.S. Computer Science, Northeastern University (in progress)
+- Software Test Engineer II, Gaming Laboratories International
+- B.Eng. Mechatronics, Simon Fraser University
