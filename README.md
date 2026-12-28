@@ -8,7 +8,7 @@ I am currently working as software engineering at Boeing, and I'm completing an 
 
 ## Now
 
-- **Bitanry Budget** is in review for the Even Hub store.
+- **[Bitanry Budget](https://hub.evenrealities.com/catalogue/com.abdullahtariq.budgetapp)** is live on Even Hub for Even Realities G2 smart glasses.
 - **Bitanry Soccer**, a 3v3 mixed reality game for Meta Quest 3, is in development.
 - I share how I build things on [YouTube](https://www.youtube.com/@bitanry).
 
