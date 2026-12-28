@@ -2,7 +2,7 @@
 
 I'm a software engineer in Vancouver. I build backend systems in Java and Spring Boot, and I ship my own apps and games as [Bitanry](https://bitanry.com).
 
-I ram currently working as software engineering at Boeing, and I'm completing an M.S. in Computer Science at Northeastern University (4.0 GPA).
+I am currently working as software engineering at Boeing, and I'm completing an M.S. in Computer Science at Northeastern University (4.0 GPA).
 
 [Portfolio](https://abdullah-tariq-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdullah-tariq-499629171/) · [YouTube](https://www.youtube.com/@bitanry) · [Bitanry](https://bitanry.com)
 
